@@ -1,6 +1,7 @@
 # Your Personal Habit Tracker
 
 Build unstoppable momentum with HabitForge. Track your daily routines, monitor progress, and transform your goals into lasting habits with this sleek MERN stack application.
+![dashboard](dash.PNG)
 
 ## Features
 
